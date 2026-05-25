@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">ProjetKotlin</string>
+    <string name="notif_added_title">Produit ajouté au panier</string>
+    <string name="notif_threshold_title">Panier important</string>
+    <string name="notif_threshold_text">Votre total a atteint %1$.2f MAD</string>
+    <string name="get_started">Get Started</string>
+    <string name="add_to_cart">Add to Cart</string>
+    <string name="checkout">Checkout</string>
+    <string name="login">Login</string>
+    <string name="signup">Sign Up</string>
+</resources>
